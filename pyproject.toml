@@ -1,0 +1,14 @@
+[project]
+name = "xeroxprep-ai"
+version = "1.0.0"
+description = "Zero-retention production-grade Photo & PDF to Crisp B&W Xerox Print Converter"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["backend/tests"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
